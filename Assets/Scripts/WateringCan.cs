@@ -4,20 +4,24 @@ using UnityEngine;
 public class WateringCan : MonoBehaviour
 {
     [Header("Pour Settings")]
-    public ParticleSystem waterParticles;   // assign in Inspector
-    public float pourAngle = 45f;           // degrees from upright
+    public ParticleSystem waterParticles;
+    public float pourAngle = 45f;   // how many degrees away from "upright" before it starts pouring
 
     private bool isPouring = false;
+    private Vector3 initialUp;      // the direction that counts as "upright"
+
+    void Start()
+    {
+        // Whatever "up" is when the scene starts, we treat as the correct upright orientation
+        initialUp = transform.up;
+    }
 
     void Update()
     {
-        // Assumption: the can's "up" direction is its upright orientation
-        // We compare it to world up (Vector3.up)
-        // When the can is tilted enough, we start pouring.
+        // How much have we tilted away from our starting upright direction?
+        float angleFromUpright = Vector3.Angle(transform.up, initialUp);
 
-        float angleFromUp = Vector3.Angle(transform.up, Vector3.up);
-
-        bool shouldPour = angleFromUp > pourAngle;
+        bool shouldPour = angleFromUpright > pourAngle;
 
         if (shouldPour && !isPouring)
         {
