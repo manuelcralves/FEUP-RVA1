@@ -3,33 +3,30 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class WateringCan : MonoBehaviour
 {
+    [Header("Pour Settings")]
     public ParticleSystem waterParticles;
-
-    // The can should pour when rotation.x is between 0 and -60
-    public float minAngle = -60f;
-    public float maxAngle = 0f;
+    
+    // Angle between spout direction and world down
+    public float pourThreshold = 40f; 
 
     private bool isPouring = false;
 
     void Update()
     {
-        float xAngle = NormalizeAngle(transform.eulerAngles.x);
+        // How much is the spout (forward) pointing downward?
+        float angleToDown = Vector3.Angle(transform.forward, Vector3.down);
 
-        // Check if X rotation is between minAngle and maxAngle
-        bool shouldPour = xAngle <= maxAngle && xAngle >= minAngle;
+        // If the spout is mostly pointing downward, start pouring
+        bool shouldPour = angleToDown < pourThreshold;
 
         if (shouldPour && !isPouring)
+        {
             StartPour();
+        }
         else if (!shouldPour && isPouring)
+        {
             StopPour();
-    }
-
-    float NormalizeAngle(float angle)
-    {
-        // Converts 0-360 range into -180 to +180 range
-        if (angle > 180f)
-            angle -= 360f;
-        return angle;
+        }
     }
 
     void StartPour()
@@ -37,7 +34,8 @@ public class WateringCan : MonoBehaviour
         isPouring = true;
         if (waterParticles != null)
             waterParticles.Play();
-        Debug.Log("Watering can: START pouring");
+
+        Debug.Log("START POUR");
     }
 
     void StopPour()
@@ -45,6 +43,7 @@ public class WateringCan : MonoBehaviour
         isPouring = false;
         if (waterParticles != null)
             waterParticles.Stop();
-        Debug.Log("Watering can: STOP pouring");
+
+        Debug.Log("STOP POUR");
     }
 }
