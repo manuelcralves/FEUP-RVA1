@@ -13,7 +13,7 @@ public class WateringCan : MonoBehaviour
     public LayerMask soilLayerMask;
 
     [Header("Debug")]
-    public bool debugRays = true;
+    public bool debugRays = false;
 
     private bool isPouring = false;
 
@@ -34,7 +34,6 @@ public class WateringCan : MonoBehaviour
 
     void UpdatePourState()
     {
-        // Spout is +Z. Compare with world down.
         float angleToDown = Vector3.Angle(transform.forward, Vector3.down);
         bool shouldPour = angleToDown < pourThreshold;
 

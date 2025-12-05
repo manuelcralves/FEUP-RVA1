@@ -7,7 +7,7 @@ public class WaterableSoil : MonoBehaviour
     public GameObject wetModel;
 
     [Header("Water Logic")]
-    public float dryDelay = 0.5f;
+    public float dryDelay = 10f;
     private float lastWaterTime;
 
     public bool isBeingWatered = false;
