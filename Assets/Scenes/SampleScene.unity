@@ -248,8 +248,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 119502283}
   wetModel: {fileID: 998903943}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &6957803
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1238,8 +1238,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1905304062}
   wetModel: {fileID: 1415558054}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &59273995
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2859,8 +2859,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 279176953}
   wetModel: {fileID: 1777409121}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &127495768
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3536,8 +3536,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1560207103}
   wetModel: {fileID: 2004133848}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &140679332
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5256,8 +5256,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1681905968}
   wetModel: {fileID: 25283896}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &184116890
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6340,8 +6340,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 393477639}
   wetModel: {fileID: 412358688}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &228545411
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6925,8 +6925,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 2110496491}
   wetModel: {fileID: 57284685}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &245745832
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7249,8 +7249,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 35499441}
   wetModel: {fileID: 1338535614}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &257991191
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7532,8 +7532,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1749193604}
   wetModel: {fileID: 1450876858}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &265455486
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8739,8 +8739,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1712410408}
   wetModel: {fileID: 1341786098}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &310021448
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9027,8 +9027,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 76290326}
   wetModel: {fileID: 838474667}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &323065048
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10554,8 +10554,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1794194005}
   wetModel: {fileID: 1760886718}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &374557247
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -17901,8 +17901,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1859963732}
   wetModel: {fileID: 1529205251}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &460345262
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -18065,8 +18065,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1958039907}
   wetModel: {fileID: 437806613}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &467361770
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -18550,8 +18550,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1279801113}
   wetModel: {fileID: 101278260}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &478619360
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -18622,8 +18622,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 122493331}
   wetModel: {fileID: 33417154}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &479996151
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -18720,8 +18720,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 442858076}
   wetModel: {fileID: 108876514}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &482654408
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -19355,8 +19355,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 487399231}
   wetModel: {fileID: 1933444736}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &496181700
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -19564,8 +19564,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1739934674}
   wetModel: {fileID: 1703286532}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &505199220
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -21413,8 +21413,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1307632641}
   wetModel: {fileID: 1386921009}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &561289883
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -21485,7 +21485,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1122494919}
   wetModel: {fileID: 220327634}
-  dryDelay: 2
+  dryDelay: 20
   isBeingWatered: 0
 --- !u!65 &564609119
 BoxCollider:
@@ -21739,8 +21739,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1930536434}
   wetModel: {fileID: 1780794731}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &576740603
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -22313,8 +22313,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1563724667}
   wetModel: {fileID: 293018531}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &603228957
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -24633,8 +24633,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 651845732}
   wetModel: {fileID: 1828398845}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &667126696
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -25194,8 +25194,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 213939348}
   wetModel: {fileID: 265053095}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &694172048
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -25992,8 +25992,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1617844407}
   wetModel: {fileID: 1730292566}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &720660570
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -27342,8 +27342,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 534619890}
   wetModel: {fileID: 1514138289}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &774656596
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -29086,8 +29086,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 851357947}
   wetModel: {fileID: 1840753983}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &832762750
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -32494,8 +32494,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 146850083}
   wetModel: {fileID: 921477068}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &971946961
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -34411,8 +34411,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 113245672}
   wetModel: {fileID: 1820187015}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1043859748
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -36617,8 +36617,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1628825140}
   wetModel: {fileID: 1113149051}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1139260270
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -37798,8 +37798,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1329582063}
   wetModel: {fileID: 1134608612}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1176995282
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -38211,8 +38211,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1266412532}
   wetModel: {fileID: 73749532}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1186314725
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -38536,8 +38536,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1221225793}
   wetModel: {fileID: 700022275}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1204932242
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -39108,8 +39108,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1190715974}
   wetModel: {fileID: 717585890}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1226005212
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -39358,8 +39358,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 650508949}
   wetModel: {fileID: 720686315}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1230679004
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -40609,8 +40609,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1507811836}
   wetModel: {fileID: 802265035}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1264988563
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -41258,8 +41258,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1521049235}
   wetModel: {fileID: 1330493263}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1288945507
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -43507,8 +43507,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1085658027}
   wetModel: {fileID: 1658910583}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1350058219
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -44988,8 +44988,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 805093607}
   wetModel: {fileID: 766115070}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1386786065
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -45930,8 +45930,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 709901770}
   wetModel: {fileID: 55804928}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1405486251
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -46284,8 +46284,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1515820720}
   wetModel: {fileID: 1358471476}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1413436500
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -46623,8 +46623,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 500256655}
   wetModel: {fileID: 1036557418}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1421821502
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -46843,8 +46843,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 692359393}
   wetModel: {fileID: 1117892122}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1435044146
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -48535,8 +48535,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 534262905}
   wetModel: {fileID: 1331078905}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1487304212
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -48722,8 +48722,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1565464920}
   wetModel: {fileID: 193008067}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1494964151
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -49336,8 +49336,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 69369605}
   wetModel: {fileID: 2117697365}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1510471687
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -51552,8 +51552,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1991153047}
   wetModel: {fileID: 1392686068}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1588894795
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -52209,8 +52209,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1258357912}
   wetModel: {fileID: 1416489361}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1611976290
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -53167,7 +53167,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1963162287}
   wetModel: {fileID: 1533542506}
-  dryDelay: 2
+  dryDelay: 20
   isBeingWatered: 1
 --- !u!65 &1639123891
 BoxCollider:
@@ -53239,8 +53239,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1622996362}
   wetModel: {fileID: 1628945959}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1641533708
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -53311,8 +53311,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1057813988}
   wetModel: {fileID: 1727864800}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1642894642
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -53714,8 +53714,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 725285223}
   wetModel: {fileID: 1234608807}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1653145378
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -56661,8 +56661,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 501452669}
   wetModel: {fileID: 510296118}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1751289628
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -57241,8 +57241,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1853615249}
   wetModel: {fileID: 843156088}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1768703092
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -59571,8 +59571,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1617609784}
   wetModel: {fileID: 841629518}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1856882898
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -59973,8 +59973,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1590109721}
   wetModel: {fileID: 843155697}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1866530826
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -61610,8 +61610,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 393261002}
   wetModel: {fileID: 70970823}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1915155127
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -61768,8 +61768,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1776145917}
   wetModel: {fileID: 200731622}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1927679461
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -62385,8 +62385,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 396747605}
   wetModel: {fileID: 1994623329}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1938099233
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -62670,8 +62670,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1390366143}
   wetModel: {fileID: 19174822}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1942142412
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -63407,8 +63407,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 161544459}
   wetModel: {fileID: 1969221277}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1974323356
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -63967,8 +63967,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 772129660}
   wetModel: {fileID: 545905298}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1988010128
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -64336,8 +64336,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1577820829}
   wetModel: {fileID: 1692890660}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1996566914
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -64408,8 +64408,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1105372484}
   wetModel: {fileID: 584134175}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &1998578247
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -65170,8 +65170,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1392475032}
   wetModel: {fileID: 6772267}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &2019315233
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -65242,8 +65242,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 905501875}
   wetModel: {fileID: 1620298130}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &2019490312
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -66766,8 +66766,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 948843811}
   wetModel: {fileID: 51668401}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &2070467441
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -67120,8 +67120,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 2116405082}
   wetModel: {fileID: 956194466}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &2082862887
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -67337,8 +67337,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 1954420176}
   wetModel: {fileID: 1284718970}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &2088066721
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -68978,8 +68978,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 290651827}
   wetModel: {fileID: 170054861}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &2137667639
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -69361,8 +69361,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterableSoil
   dryModel: {fileID: 827671525}
   wetModel: {fileID: 972548150}
-  dryDelay: 2
-  isBeingWatered: 1
+  dryDelay: 20
+  isBeingWatered: 0
 --- !u!65 &2143233984
 BoxCollider:
   m_ObjectHideFlags: 0
