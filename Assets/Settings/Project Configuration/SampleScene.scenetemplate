@@ -384,6 +384,8 @@ MonoBehaviour:
     instantiationMode: 0
   - dependency: {fileID: 385149228991263841, guid: cf1bb640876a91e4997cea209e11bc30, type: 3}
     instantiationMode: 0
+  - dependency: {fileID: 1787263219254001300, guid: 6a569dee7ed91c94faf2d5ec549f139b, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 8900000, guid: bfb8f0735ac8c9b43a2f0251aea88e11, type: 3}
     instantiationMode: 0
   - dependency: {fileID: 2800000, guid: 85e675893a909864d9c237e20202651b, type: 3}

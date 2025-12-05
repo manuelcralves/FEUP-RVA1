@@ -5,18 +5,37 @@ public class WateringCan : MonoBehaviour
 {
     [Header("Pour Settings")]
     public ParticleSystem waterParticles;
-    
-    // Angle between spout direction and world down
-    public float pourThreshold = 40f; 
+    public float pourThreshold = 40f;
+
+    [Header("Soil Detection")]
+    public Transform spoutPoint;
+    public float waterRayDistance = 2f;
+    public LayerMask soilLayerMask;
+
+    [Header("Debug")]
+    public bool debugRays = true;
 
     private bool isPouring = false;
 
     void Update()
     {
-        // How much is the spout (forward) pointing downward?
-        float angleToDown = Vector3.Angle(transform.forward, Vector3.down);
+        UpdatePourState();
 
-        // If the spout is mostly pointing downward, start pouring
+        if (isPouring)
+        {
+            CheckSoilUnderSpout();
+        }
+        else if (debugRays && spoutPoint != null)
+        {
+            // Show a gray ray when not pouring
+            Debug.DrawRay(spoutPoint.position, Vector3.down * waterRayDistance, Color.gray);
+        }
+    }
+
+    void UpdatePourState()
+    {
+        // Spout is +Z. Compare with world down.
+        float angleToDown = Vector3.Angle(transform.forward, Vector3.down);
         bool shouldPour = angleToDown < pourThreshold;
 
         if (shouldPour && !isPouring)
@@ -29,21 +48,48 @@ public class WateringCan : MonoBehaviour
         }
     }
 
+    void CheckSoilUnderSpout()
+    {
+        if (spoutPoint == null)
+            return;
+
+        Ray ray = new Ray(spoutPoint.position, Vector3.down);
+        RaycastHit hit;
+
+        if (Physics.Raycast(ray, out hit, waterRayDistance, soilLayerMask, QueryTriggerInteraction.Ignore))
+        {
+            // we hit soil
+            var soil = hit.collider.GetComponent<WaterableSoil>();
+            if (soil != null)
+            {
+                soil.SetWateredNow();
+            }
+
+            if (debugRays)
+            {
+                Debug.DrawLine(ray.origin, hit.point, Color.cyan);     // hit segment
+            }
+        }
+        else
+        {
+            if (debugRays)
+            {
+                Debug.DrawRay(ray.origin, ray.direction * waterRayDistance, Color.red);  // miss
+            }
+        }
+    }
+
     void StartPour()
     {
         isPouring = true;
-        if (waterParticles != null)
+        if (waterParticles != null && !waterParticles.isPlaying)
             waterParticles.Play();
-
-        Debug.Log("START POUR");
     }
 
     void StopPour()
     {
         isPouring = false;
-        if (waterParticles != null)
+        if (waterParticles != null && waterParticles.isPlaying)
             waterParticles.Stop();
-
-        Debug.Log("STOP POUR");
     }
 }
