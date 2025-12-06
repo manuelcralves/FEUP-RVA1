@@ -7,26 +7,31 @@ public class WaterableSoil : MonoBehaviour
     public GameObject wetModel;
 
     [Header("Water Logic")]
-    public float dryDelay = 10f;
+    public float dryDelay = 0.5f;
     private float lastWaterTime;
 
     public bool isBeingWatered = false;
 
-    void Update()
+    [Header("Plant Occupancy")]
+    [Tooltip("Reference to the plant currently occupying this soil (if any).")]
+    public GameObject currentPlantRoot;
+
+    public bool IsOccupied => currentPlantRoot != null;
+
+    public void SetWateredNow()
     {
-        // If we haven't been watered recently, turn off "being watered"
+        isBeingWatered = true;
+        lastWaterTime = Time.time;
+    }
+
+    private void Update()
+    {
         if (Time.time - lastWaterTime > dryDelay)
         {
             isBeingWatered = false;
         }
 
         UpdateVisualState();
-    }
-
-    public void SetWateredNow()
-    {
-        isBeingWatered = true;
-        lastWaterTime = Time.time;
     }
 
     private void UpdateVisualState()
@@ -43,5 +48,17 @@ public class WaterableSoil : MonoBehaviour
             dryModel.SetActive(true);
             wetModel.SetActive(false);
         }
+    }
+
+
+    public void RegisterPlant(GameObject plantRoot)
+    {
+        currentPlantRoot = plantRoot;
+    }
+
+
+    public void ClearPlant()
+    {
+        currentPlantRoot = null;
     }
 }

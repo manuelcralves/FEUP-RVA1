@@ -5,7 +5,7 @@ public class Seed : MonoBehaviour
 {
     [Header("Plant Growth Setup")]
     [Tooltip("The 4 prefabs for this plant's stages (0..3).")]
-    public GameObject[] plantStagePrefabs; // 4 elements
+    public GameObject[] plantStagePrefabs; 
 
     [Tooltip("Vertical offset to place plant above the soil surface.")]
     public float plantYOffset = 0.01f;
@@ -24,7 +24,6 @@ public class Seed : MonoBehaviour
             Debug.LogWarning($"Seed: Soil layer '{soilLayerName}' not found. Check layer setup.", this);
         }
 
-        // Seed collider should NOT be a trigger
         var col = GetComponent<Collider>();
         col.isTrigger = false;
     }
@@ -33,7 +32,6 @@ public class Seed : MonoBehaviour
     {
         if (soilLayer == -1) return;
 
-        // Check if we touched a soil tile trigger
         if (other.gameObject.layer == soilLayer)
         {
             SpawnPlantOnSoil(other);
@@ -49,12 +47,24 @@ public class Seed : MonoBehaviour
             return;
         }
 
-        // Determine spawn height based on soil collider
+        WaterableSoil soil = soilCollider.GetComponent<WaterableSoil>()
+                              ?? soilCollider.GetComponentInParent<WaterableSoil>();
+
+        if (soil == null)
+        {
+            Debug.LogWarning("Seed hit a Soil-layer collider without a WaterableSoil component.", soilCollider);
+            return;
+        }
+
+        if (soil.IsOccupied)
+        {
+            Debug.Log("Seed: soil tile is already occupied, not planting another plant.", soilCollider);
+            return;
+        }
+
         Bounds soilBounds = soilCollider.bounds;
-        float middleX = soilBounds.min.x + (soilBounds.max.x -soilBounds.min.x) / 2;
-        float middleZ = soilBounds.min.z + (soilBounds.max.z -soilBounds.min.z) / 2;
-
-
+        float middleX = soilBounds.min.x + (soilBounds.max.x - soilBounds.min.x) / 2f;
+        float middleZ = soilBounds.min.z + (soilBounds.max.z - soilBounds.min.z) / 2f;
 
         Vector3 spawnPos = new Vector3(
             middleX,
@@ -62,12 +72,12 @@ public class Seed : MonoBehaviour
             middleZ
         );
 
-        // Create a root object for the plant
         GameObject plantRoot = new GameObject("Plant_" + plantStagePrefabs[0].name);
         plantRoot.transform.position = spawnPos;
 
-        // Add growth controller
         PlantGrowth growth = plantRoot.AddComponent<PlantGrowth>();
         growth.stagePrefabs = plantStagePrefabs;
+
+        soil.RegisterPlant(plantRoot);
     }
 }

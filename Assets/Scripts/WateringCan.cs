@@ -55,7 +55,7 @@ public class WateringCan : MonoBehaviour
         Ray ray = new Ray(spoutPoint.position, Vector3.down);
         RaycastHit hit;
 
-        if (Physics.Raycast(ray, out hit, waterRayDistance, soilLayerMask, QueryTriggerInteraction.Ignore))
+        if (Physics.Raycast(ray, out hit, waterRayDistance, soilLayerMask, QueryTriggerInteraction.Collide))
         {
             // we hit soil
             var soil = hit.collider.GetComponent<WaterableSoil>();
