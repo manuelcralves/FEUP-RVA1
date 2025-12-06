@@ -1,55 +1,35 @@
 using UnityEngine;
 
+[RequireComponent(typeof(Rigidbody), typeof(Collider))]
 public class Seed : MonoBehaviour
 {
-    [Header("Plant Settings")]
-    public GameObject plantPrefab;   // Assign your Plant prefab here
-    public float growDelay = 1.0f;   // Time (in seconds) before the plant appears
+    [Tooltip("Name of the layer that represents soil.")]
+    public string soilLayerName = "Soil";
 
-    private bool _hasPlanted = false;
-    private Vector3 _plantPosition;
+    private int soilLayer;
 
-    private void OnCollisionEnter(Collision collision)
+    private void Awake()
     {
-        Debug.Log(collision.gameObject.name + collision.gameObject.tag);
-
-        // Avoid planting multiple times
-        if (_hasPlanted) return;
-        // Only plant when hitting the ground
-        if (collision.gameObject.CompareTag("Ground"))
+        soilLayer = LayerMask.NameToLayer(soilLayerName);
+        if (soilLayer == -1)
         {
-            _hasPlanted = true;
-
-            // Where to spawn the plant – you can also use transform.position
-            _plantPosition = transform.position;
-
-            // Optional: hide the seed visually and disable physics while we "wait"
-            var renderer = GetComponent<MeshRenderer>();
-            if (renderer != null) renderer.enabled = false;
-
-            var collider = GetComponent<Collider>();
-            if (collider != null) collider.enabled = false;
-
-            var rb = GetComponent<Rigidbody>();
-            if (rb != null)
-            {
-                rb.isKinematic = true;
-                rb.useGravity = false;
-            }
-
-            // Wait a bit, then spawn the plant
-            Invoke(nameof(SpawnPlant), growDelay);
+            Debug.LogWarning($"Soil layer '{soilLayerName}' not found. Check your layer setup.");
         }
+
+        // Ensure the seed collider is NOT a trigger, so it can enter soil triggers
+        var col = GetComponent<Collider>();
+        col.isTrigger = false;
     }
 
-    private void SpawnPlant()
+    private void OnTriggerEnter(Collider other)
     {
-        if (plantPrefab != null)
-        {
-            Instantiate(plantPrefab, _plantPosition, Quaternion.identity);
-        }
+        if (soilLayer == -1) return;
 
-        // Destroy the seed object after planting
-        Destroy(gameObject);
+        // We entered a trigger; if it's soil, disappear
+        if (other.gameObject.layer == soilLayer)
+        {
+            Debug.Log("Seed entered soil trigger, destroying seed.");
+            Destroy(gameObject);
+        }
     }
 }
