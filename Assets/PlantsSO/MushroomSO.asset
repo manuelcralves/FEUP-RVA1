@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36552c92c7db99644a888f1af3fa20eb, type: 3}
+  m_Name: MushroomSO
+  m_EditorClassIdentifier: Assembly-CSharp::PlantSo
+  plantName: Broccoli
+  PlantPrefabs:
+  - {fileID: 3671648868132710387, guid: 81deb2d587bf15041867526f766c512c, type: 3}
+  - {fileID: 5787875867516966417, guid: 3b1e5cc58c2674149ba6c3d507969922, type: 3}
+  - {fileID: 1177130784684977186, guid: db349d6ba73da3244b8f16c2c0e30065, type: 3}
+  CropTime: 40
+  CropReward: 1

@@ -1,64 +1,59 @@
 using UnityEngine;
 
-public class WaterableSoil : MonoBehaviour
+public class WaterableSoil : MonoBehaviour, ITimeTracker
 {
-    [Header("Soil Models")]
+    [Header("Visuals")]
     public GameObject dryModel;
     public GameObject wetModel;
 
-    [Header("Water Logic")]
-    public float dryDelay = 0.5f;
-    private float lastWaterTime;
+    [Header("Settings")]
+    public float dryDelay = 15f;
+    private float currentWetTime;
 
     public bool isBeingWatered = false;
-
-    [Header("Plant Occupancy")]
-    [Tooltip("Reference to the plant currently occupying this soil (if any).")]
+    
     public GameObject currentPlantRoot;
-
     public bool IsOccupied => currentPlantRoot != null;
+
+    private void Start()
+    {
+        TimeManager.instance.RegisterTracker(this);
+        UpdateVisualState();
+    }
+
+    private void OnDestroy()
+    {
+        if (TimeManager.instance != null) 
+            TimeManager.instance.UnregisterTracker(this);
+    }
 
     public void SetWateredNow()
     {
         isBeingWatered = true;
-        lastWaterTime = Time.time;
+        currentWetTime = dryDelay;
+        UpdateVisualState();
     }
 
-    private void Update()
+    public void OnTimeTick(float deltaTime)
     {
-        if (Time.time - lastWaterTime > dryDelay)
+        if (isBeingWatered)
         {
-            isBeingWatered = false;
-        }
+            currentWetTime -= deltaTime;
 
-        UpdateVisualState();
+            if (currentWetTime <= 0)
+            {
+                isBeingWatered = false;
+                UpdateVisualState();
+            }
+        }
     }
 
     private void UpdateVisualState()
     {
-        if (dryModel == null || wetModel == null) return;
-
-        if (isBeingWatered)
-        {
-            dryModel.SetActive(false);
-            wetModel.SetActive(true);
-        }
-        else
-        {
-            dryModel.SetActive(true);
-            wetModel.SetActive(false);
-        }
+        if (dryModel) dryModel.SetActive(!isBeingWatered);
+        if (wetModel) wetModel.SetActive(isBeingWatered);
     }
 
-
-    public void RegisterPlant(GameObject plantRoot)
-    {
-        currentPlantRoot = plantRoot;
-    }
-
-
-    public void ClearPlant()
-    {
-        currentPlantRoot = null;
-    }
+    public void RegisterPlant(GameObject plant) => currentPlantRoot = plant;
+    public void ClearPlant() => currentPlantRoot = null;
 }
