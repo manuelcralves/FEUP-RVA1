@@ -216,13 +216,13 @@ PrefabInstance:
       addedObject: {fileID: 2294734041842037985}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 75f1f51cbd5b5354bbec1ea3f67ee8cd, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7832721946919635340}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 75f1f51cbd5b5354bbec1ea3f67ee8cd, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 3300448302960705498}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 75f1f51cbd5b5354bbec1ea3f67ee8cd, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5629227395702634843}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 75f1f51cbd5b5354bbec1ea3f67ee8cd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -5151371258183669397}
   m_SourcePrefab: {fileID: 100100000, guid: 75f1f51cbd5b5354bbec1ea3f67ee8cd, type: 3}
 --- !u!1 &7455149707720660963 stripped
 GameObject:
@@ -244,33 +244,6 @@ MonoBehaviour:
   seedPrefab: {fileID: 4409459148145483696, guid: 5cd3f6435452e864db9ca9c82b22e1fe, type: 3}
   spawnPoint: {fileID: 721745382443583035}
   maxSeeds: -1
---- !u!54 &7832721946919635340
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7455149707720660963}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 0
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!65 &3300448302960705498
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -376,6 +349,33 @@ MonoBehaviour:
   m_StartingHoverFilters: []
   m_StartingSelectFilters: []
   m_StartingInteractionStrengthFilters: []
+--- !u!54 &-5151371258183669397
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7455149707720660963}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!4 &7799622695288327513 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 75f1f51cbd5b5354bbec1ea3f67ee8cd, type: 3}
