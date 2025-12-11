@@ -3,7 +3,7 @@ using UnityEngine;
 public class SkyboxManager : MonoBehaviour
 {
     [Header("Available Skyboxes")]
-    public Material[] skyboxMaterials;  // assign in Inspector
+    public Material[] skyboxMaterials;  
 
     public void SetSkyboxByIndex(int index)
     {

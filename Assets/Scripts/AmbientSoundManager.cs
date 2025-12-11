@@ -4,7 +4,7 @@ public class AmbientSoundManager : MonoBehaviour
 {
     [Header("Ambient Audio")]
     public AudioSource ambientSource;
-    public AudioClip[] ambientClips;  // assign in Inspector
+    public AudioClip[] ambientClips; 
 
     public void SetAmbientByIndex(int index)
     {

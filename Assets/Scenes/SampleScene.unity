@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.3584906, g: 0.3584906, b: 0.3584906, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: 5d133deeaa66ed445853e946ff25e073, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: d9dca9ae1786c394f9e79c637aa9a7bf, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -3837,7 +3837,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: c97b5297300f42a449fad2bea142f204, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 21d74de439d36314d828faa85ad908a4, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.35
   m_Pitch: 1
@@ -3937,8 +3937,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AmbientSoundManager
   ambientSource: {fileID: 126320570}
   ambientClips:
-  - {fileID: 8300000, guid: 0bbc57d96227b984d83f6ea9834dec28, type: 3}
   - {fileID: 8300000, guid: 21d74de439d36314d828faa85ad908a4, type: 3}
+  - {fileID: 8300000, guid: 0bbc57d96227b984d83f6ea9834dec28, type: 3}
 --- !u!4 &126320572
 Transform:
   m_ObjectHideFlags: 0
@@ -7713,13 +7713,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkyboxManager
   skyboxMaterials:
+  - {fileID: 2100000, guid: d9dca9ae1786c394f9e79c637aa9a7bf, type: 2}
   - {fileID: 2100000, guid: f531e09e2ad2fb440b4eed7605863143, type: 2}
   - {fileID: 2100000, guid: efd1c33efd2d58340b88804268e6833f, type: 2}
   - {fileID: 2100000, guid: c52c5d7968fa6c9499b0b5752f899bfb, type: 2}
   - {fileID: 2100000, guid: 72deae4d18418f94688abef8e8483df0, type: 2}
   - {fileID: 2100000, guid: 85cf0b004bc4a654b9e501efcce47902, type: 2}
   - {fileID: 2100000, guid: e391f00234292cc4f935308c11cf0e54, type: 2}
-  - {fileID: 2100000, guid: d9dca9ae1786c394f9e79c637aa9a7bf, type: 2}
   - {fileID: 2100000, guid: d4454f71d85928744be7771e2143dab7, type: 2}
   - {fileID: 2100000, guid: 369b9ebe3a62b904dbc19bd332b44086, type: 2}
   - {fileID: 2100000, guid: 2039a0ad0a9d05549928b70362f54902, type: 2}
