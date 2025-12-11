@@ -175,7 +175,7 @@ public class WateringCan : MonoBehaviour
         return Physics.OverlapSphere(spoutPoint.position, spoutCheckRadius, waterLayerMask, QueryTriggerInteraction.Collide).Length > 0;
     }
     
-    bool IsHeld()
+    public bool IsHeld()
     {
         if (!requireHeldToRefill) return true;
         return isHeld;
