@@ -53,6 +53,32 @@ public class PlantObject : MonoBehaviour, ITimeTracker
         }
     }
 
+    // Public API for harvesting
+    public bool IsFinished()
+    {
+        return isFinished;
+    }
+
+    // Called by harvest tools (sickle). Destroys the visible plant and cleans up.
+    public void Harvest()
+    {
+        if (!isFinished) return;
+
+        if (currentPlant != null)
+        {
+            Destroy(currentPlant);
+            currentPlant = null;
+        }
+
+        isFinished = false;
+
+        if (TimeManager.instance != null)
+            TimeManager.instance.UnregisterTracker(this);
+
+        // Optionally destroy this component/gameobject depending on desired behavior.
+        // For now we keep the PlantObject so soil state remains; callers can Destroy(gameObject) if needed.
+    }
+
     private void OnDestroy()
     {
         if (TimeManager.instance != null) 
