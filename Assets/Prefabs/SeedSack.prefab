@@ -241,7 +241,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 371ef29f6838e774ab7a7fd20b5a6e46, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeedSack
-  seedPrefab: {fileID: 2828517591743262345, guid: d29f51edcd089084ab0543c662150d52, type: 3}
+  seedPrefab: {fileID: 4409459148145483696, guid: 5cd3f6435452e864db9ca9c82b22e1fe, type: 3}
   spawnPoint: {fileID: 721745382443583035}
   maxSeeds: -1
 --- !u!54 &7832721946919635340

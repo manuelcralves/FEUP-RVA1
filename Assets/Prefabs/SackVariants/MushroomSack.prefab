@@ -11,7 +11,7 @@ PrefabInstance:
     - target: {fileID: 2294734041842037985, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
       propertyPath: seedPrefab
       value: 
-      objectReference: {fileID: 5308625970288183565, guid: 2bb9a0fe03e087945baca4d0ab40bf4a, type: 3}
+      objectReference: {fileID: 6674409328182492719, guid: 2fedf4b3c7e89844f9f22ed82f3b4eb2, type: 3}
     - target: {fileID: 7455149707720660963, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
       propertyPath: m_Name
       value: MushroomSack
