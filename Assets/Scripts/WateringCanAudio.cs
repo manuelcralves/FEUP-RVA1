@@ -5,8 +5,8 @@ public class WateringCanAudio : MonoBehaviour
     public WateringCan can;
 
     [Header("Audio Clips")]
-    public AudioClip wateringClip; // som de regar (loop)
-    public AudioClip fillingClip;  // som de encher (loop)
+    public AudioClip wateringClip;
+    public AudioClip fillingClip;
 
     [Range(0f, 1f)]
     public float volume = 1f;
@@ -21,13 +21,12 @@ public class WateringCanAudio : MonoBehaviour
 
     void Awake()
     {
-        // Usa ou cria um AudioSource no mesmo GameObject
         source = GetComponent<AudioSource>();
         if (source == null) source = gameObject.AddComponent<AudioSource>();
 
         source.loop = true;
         source.playOnAwake = false;
-        source.spatialBlend = 1f; // 3D
+        source.spatialBlend = 1f;
         source.volume = volume;
     }
 
@@ -61,7 +60,7 @@ public class WateringCanAudio : MonoBehaviour
 
     void SetState(State newState)
     {
-        if (newState == currentState) return; // evita reiniciar o som se não mudou
+        if (newState == currentState) return;
 
         currentState = newState;
 

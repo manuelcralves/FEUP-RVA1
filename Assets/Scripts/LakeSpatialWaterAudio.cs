@@ -4,7 +4,7 @@ using UnityEngine;
 public class LakeSpatialWaterAudio : MonoBehaviour
 {
     [Header("Lake Setup")]
-    public Transform lakeRoot;                 // Parent object containing all water tiles
+    public Transform lakeRoot;
     public string tileNamePrefix = "3D_Tile_Water_01A";
     public bool runOnStart = true;
 
@@ -30,7 +30,7 @@ public class LakeSpatialWaterAudio : MonoBehaviour
         audioSource.clip = waterLoop;
         audioSource.loop = true;
         audioSource.playOnAwake = false;
-        audioSource.spatialBlend = 1f;                 // FULL 3D
+        audioSource.spatialBlend = 1f;
         audioSource.rolloffMode = AudioRolloffMode.Logarithmic;
         audioSource.minDistance = minDistance;
         audioSource.maxDistance = maxDistance;

@@ -24,10 +24,8 @@ public class SoundDropdownHandler : MonoBehaviour
             return;
         }
 
-        // Clear existing options
         dropdown.ClearOptions();
 
-        // Build options based on clip names
         var options = new System.Collections.Generic.List<string>();
 
         for (int i = 0; i < soundManager.ambientClips.Length; i++)
@@ -41,10 +39,8 @@ public class SoundDropdownHandler : MonoBehaviour
 
         dropdown.AddOptions(options);
 
-        // Start listening for changes
         dropdown.onValueChanged.AddListener(OnDropdownChanged);
 
-        // Optionally start at index 0
         dropdown.value = 0;
         OnDropdownChanged(0);
     }
@@ -56,7 +52,6 @@ public class SoundDropdownHandler : MonoBehaviour
 
     private string FormatName(string raw)
     {
-        // Optional: clean up names
         raw = raw.Replace("Ambience_", "");
         raw = raw.Replace("_", " ");
         return raw;

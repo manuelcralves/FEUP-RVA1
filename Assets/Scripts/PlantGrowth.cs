@@ -3,7 +3,7 @@ using UnityEngine;
 public class PlantGrowth : MonoBehaviour
 {
     [Header("Stage Prefabs (in order)")]
-    public GameObject[] stagePrefabs; // 0..3 = stages 1..4
+    public GameObject[] stagePrefabs;
 
     [Header("Stage Durations (seconds per stage)")]
     public float[] stageDurations = { 5f, 5f, 5f, 5f };
@@ -49,7 +49,6 @@ public class PlantGrowth : MonoBehaviour
             }
             else
             {
-                // Reached final stage, stop updating
                 enabled = false;
             }
         }
@@ -57,7 +56,6 @@ public class PlantGrowth : MonoBehaviour
 
     private void AdvanceToStage(int stageIndex)
     {
-        // destroy previous stage instance
         if (currentStageInstance != null)
             Destroy(currentStageInstance);
 
@@ -71,7 +69,7 @@ public class PlantGrowth : MonoBehaviour
                 prefab,
                 transform.position,
                 transform.rotation,
-                transform   // parent under this Plant root
+                transform
             );
         }
         else

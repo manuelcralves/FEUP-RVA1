@@ -27,7 +27,6 @@ public class AmbientSoundManager : MonoBehaviour
             return;
         }
 
-        // If it's already playing this clip, do nothing
         if (ambientSource != null)
         {
             if (ambientSource.clip == clip && ambientSource.isPlaying)

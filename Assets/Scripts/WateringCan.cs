@@ -7,11 +7,11 @@ public class WateringCan : MonoBehaviour
     [Header("Pour Settings")]
     public ParticleSystem waterParticles;
     public float pourThreshold = 40f;
-    public float drainRatePerSecond = 0.2f; // units per second while pouring
+    public float drainRatePerSecond = 0.2f;
 
     [Header("Capacity")]
-    public float maxWater = 1.0f;           // total units when full
-    [SerializeField] private float currentWater = 1.0f; // starts full
+    public float maxWater = 1.0f;
+    [SerializeField] private float currentWater = 1.0f;
 
     [Header("Soil Detection")]
     public Transform spoutPoint;
@@ -21,10 +21,9 @@ public class WateringCan : MonoBehaviour
     [Header("Refill on Water")]
     public float refillRatePerSecond = 0.5f;
     public LayerMask waterLayerMask;
-    public float spoutCheckRadius = 0.05f; // small sphere around spout
+    public float spoutCheckRadius = 0.05f;
     public bool requireHeldToRefill = true;
     
-    // Optional XR refererence; if absent, use manual flag
     [Tooltip("Set true from your grab script if not using XRGrabInteractable.")]
     public bool isHeld = false;
 
@@ -146,7 +145,6 @@ public class WateringCan : MonoBehaviour
         UpdateParticleEmission();
     }
 
-    // Refill logic: works with trigger or collision
     void OnTriggerStay(Collider other)
     {
         if (IsWater(other))
@@ -171,7 +169,6 @@ public class WateringCan : MonoBehaviour
     bool IsSpoutSubmerged()
     {
         if (spoutPoint == null) return false;
-        // Overlap a small sphere at the spout against water layer
         return Physics.OverlapSphere(spoutPoint.position, spoutCheckRadius, waterLayerMask, QueryTriggerInteraction.Collide).Length > 0;
     }
     
@@ -183,7 +180,7 @@ public class WateringCan : MonoBehaviour
 
     void RefillContinuous(float deltaTime)
     {
-        if (isPouring) return; // don't refill while pouring out
+        if (isPouring) return;
         if (currentWater >= maxWater) return;
 
         currentWater = Mathf.Min(maxWater, currentWater + refillRatePerSecond * deltaTime);
@@ -202,7 +199,6 @@ public class WateringCan : MonoBehaviour
         emissionModule.rateOverTime = rate;
     }
 
-    // Public helpers
 
     public float GetFillPercent()
     {
