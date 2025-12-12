@@ -12,6 +12,26 @@ PrefabInstance:
       propertyPath: seedPrefab
       value: 
       objectReference: {fileID: 6125217051582216400, guid: 599c8d38ec23bb04b849050b3a9f59ca, type: 3}
+    - target: {fileID: 5629227395702634843, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5629227395702634843, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 6666962386504341125}
+    - target: {fileID: 5629227395702634843, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SpawnSeed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5629227395702634843, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: SeedSack, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5629227395702634843, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 7455149707720660963, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
       propertyPath: m_Name
       value: SunflowerSack
@@ -61,3 +81,14 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
+--- !u!114 &6666962386504341125 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2294734041842037985, guid: c4ca2425c51c93245939e3ebbbce4cd2, type: 3}
+  m_PrefabInstance: {fileID: 4854113507526238820}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 371ef29f6838e774ab7a7fd20b5a6e46, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SeedSack

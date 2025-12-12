@@ -2,13 +2,18 @@ using UnityEngine;
 
 public class PlantObject : MonoBehaviour, ITimeTracker
 {
-    private PlantSo plant;
-    private WaterableSoil assignedSoil;
+    [Header("Settings")]
+    public PlantSo plant;
+    [Tooltip("Progress UI prefab to display growth")]
+    public GameObject progressUiPrefab;
+    public float uiHeightOffset = 0.5f;
 
+    private WaterableSoil assignedSoil;
     private int currentStage;
     private float currentTime;
     private GameObject currentPlant;
     private bool isFinished = false;
+    private PlantUI activeUI;
 
     public void Initialize(PlantSo plantData, WaterableSoil soil)
     {
@@ -20,6 +25,13 @@ public class PlantObject : MonoBehaviour, ITimeTracker
         {
             currentPlant = Instantiate(plant.GetPlantByStage(currentStage), transform);
         }
+
+        if (progressUiPrefab != null)
+        {
+            GameObject uiObj = Instantiate(progressUiPrefab, transform.position + Vector3.up * uiHeightOffset, Quaternion.identity, transform);
+            activeUI = uiObj.GetComponent<PlantUI>();
+            activeUI.UpdateProgress(0);
+        }
     }
 
     public void OnTimeTick(float deltaTime)
@@ -28,6 +40,7 @@ public class PlantObject : MonoBehaviour, ITimeTracker
 
         float multiplier = (assignedSoil != null && assignedSoil.isBeingWatered) ? 1.5f : 1.0f;
         currentTime += deltaTime * multiplier;
+        UpdateProgressUI();
 
         if (currentTime >= plant.CropTime)
         {
@@ -43,40 +56,62 @@ public class PlantObject : MonoBehaviour, ITimeTracker
                 {
                     currentPlant = Instantiate(nextPrefab, transform);
                 }
-            }
-            else
-            {
-                isFinished = true;
-                Debug.Log($"Plant {plant.plantName} fully grown!");
-                TimeManager.instance.UnregisterTracker(this);
+
+                if (currentStage == plant.PlantPrefabs.Count - 1)
+                {
+                    FinishGrowth();
+                }
             }
         }
     }
 
-    // Public API for harvesting
+    private void UpdateProgressUI()
+    {
+        if (activeUI == null) return;
+
+        int growthStages = plant.PlantPrefabs.Count - 1;
+        float totalDuration = plant.CropTime * growthStages;
+        float currentTotalTime = (currentStage * plant.CropTime) + currentTime;
+        float percentage = currentTotalTime / totalDuration;
+
+        activeUI.UpdateProgress(percentage);
+    }
+
+    private void FinishGrowth()
+    {
+        isFinished = true;
+        Debug.Log($"Plant {plant.plantName} fully grown!");
+        TimeManager.instance.UnregisterTracker(this);
+
+        if (activeUI != null)
+        {
+            activeUI.Toggle(false); 
+        }
+    }
+
     public bool IsFinished()
     {
         return isFinished;
     }
 
-    // Called by harvest tools (sickle). Destroys the visible plant and cleans up.
     public void Harvest()
     {
         if (!isFinished) return;
 
-        if (currentPlant != null)
+        if (plant.HarvestPrefab != null)
         {
-            Destroy(currentPlant);
-            currentPlant = null;
+            for (int i = 0; i < plant.DropAmount; i++)
+            {
+                Vector3 randomOffset = Random.insideUnitSphere * 0.2f;
+                randomOffset.y = 0.5f;
+                Instantiate(plant.HarvestPrefab, transform.position + randomOffset, Quaternion.identity);
+            }
         }
 
-        isFinished = false;
-
-        if (TimeManager.instance != null)
-            TimeManager.instance.UnregisterTracker(this);
-
-        // Optionally destroy this component/gameobject depending on desired behavior.
-        // For now we keep the PlantObject so soil state remains; callers can Destroy(gameObject) if needed.
+        if (assignedSoil != null) assignedSoil.ClearPlant();
+        if (TimeManager.instance != null) TimeManager.instance.UnregisterTracker(this);
+        
+        Destroy(gameObject); 
     }
 
     private void OnDestroy()

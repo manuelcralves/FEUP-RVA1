@@ -1,68 +1,97 @@
 using UnityEngine;
-
+using UnityEngine.XR.Interaction.Toolkit;
 
 [RequireComponent(typeof(Collider))]
+[RequireComponent(typeof(Rigidbody))]
 public class Sickle : MonoBehaviour
 {
-    [Header("Harvest")]
-    public GameObject harvestedPrefab; // optional prefab to spawn when harvesting
+    [Header("Settings")]
     public AudioClip harvestSound;
 
-    [Header("XR")]
-    public bool requireHeld = true;
-
-    UnityEngine.XR.Interaction.Toolkit.Interactables.XRBaseInteractable xrInteractable;
-    bool isHeld = false;
+    private UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable grabInteractable;
+    private PlantObject currentTarget = null;
 
     void Awake()
     {
-        xrInteractable = GetComponent<UnityEngine.XR.Interaction.Toolkit.Interactables.XRBaseInteractable>();
-        if (xrInteractable != null)
+        grabInteractable = GetComponent<UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable>();
+        if (grabInteractable == null) 
+            Debug.LogError("ERROR: Sickle is missing XRGrabInteractable component!");
+    }
+
+    void OnEnable()
+    {
+        if (grabInteractable != null)
         {
-            xrInteractable.selectEntered.AddListener(_ => isHeld = true);
-            xrInteractable.selectExited.AddListener(_ => isHeld = false);
+            grabInteractable.activated.AddListener(OnTriggerPressed);
+            Debug.Log("Sickle: Trigger event registered.");
         }
     }
 
-    void OnDestroy()
+    void OnDisable()
     {
-        if (xrInteractable != null)
+        if (grabInteractable != null)
         {
-            xrInteractable.selectEntered.RemoveListener(_ => isHeld = true);
-            xrInteractable.selectExited.RemoveListener(_ => isHeld = false);
+            grabInteractable.activated.RemoveListener(OnTriggerPressed);
         }
+    }
+
+    private void OnTriggerPressed(ActivateEventArgs args)
+    {
+        Debug.Log("Sickle: Trigger Pressed!");
+
+        if (currentTarget == null)
+        {
+            Debug.Log("Sickle: Trigger pressed, but not touching any valid plant.");
+            return;
+        }
+
+        if (currentTarget.IsFinished())
+        {
+            Debug.Log($"Sickle: Attempting to harvest {currentTarget.name}...");
+            PerformHarvest();
+        }
+        else
+        {
+            Debug.Log("Sickle: Plant is not ready yet.");
+        }
+    }
+
+    private void PerformHarvest()
+    {
+        if (harvestSound != null)
+            AudioSource.PlayClipAtPoint(harvestSound, transform.position);
+
+        currentTarget.Harvest();
+        currentTarget = null;
+        Debug.Log("Sickle: Harvest complete!");
     }
 
     void OnTriggerEnter(Collider other)
     {
-        TryHarvest(other);
-    }
+        PlantObject plant = other.GetComponentInParent<PlantObject>();
 
-    void OnTriggerStay(Collider other)
-    {
-        TryHarvest(other);
-    }
-
-    void TryHarvest(Collider other)
-    {
-        if (requireHeld && !isHeld) return;
-
-        var plant = other.GetComponentInParent<PlantObject>();
-        if (plant == null) return;
-
-        if (!plant.IsFinished()) return;
-
-        // Spawn harvested prefab if assigned
-        if (harvestedPrefab != null)
+        if (plant != null)
         {
-            var pos = plant.transform.position;
-            var rot = Quaternion.identity;
-            Instantiate(harvestedPrefab, pos, rot);
+            if (plant.IsFinished())
+            {
+                currentTarget = plant;
+                Debug.Log($"Sickle: TARGET DETECTED - {plant.name} (Ready to harvest)");
+            }
+            else
+            {
+                Debug.Log($"Sickle: Touched plant {plant.name}, but it hasn't fully grown yet.");
+            }
         }
+    }
 
-        if (harvestSound != null)
-            AudioSource.PlayClipAtPoint(harvestSound, transform.position);
+    void OnTriggerExit(Collider other)
+    {
+        PlantObject plant = other.GetComponentInParent<PlantObject>();
 
-        plant.Harvest();
+        if (plant != null && plant == currentTarget)
+        {
+            currentTarget = null;
+            Debug.Log("Sickle: Left plant (Target lost).");
+        }
     }
 }

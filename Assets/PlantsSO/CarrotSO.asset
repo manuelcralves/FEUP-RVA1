@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 36552c92c7db99644a888f1af3fa20eb, type: 3}
   m_Name: CarrotSO
   m_EditorClassIdentifier: Assembly-CSharp::PlantSo
-  plantName: Broccoli
+  plantName: Carrot
   PlantPrefabs:
   - {fileID: 2582875128571546930, guid: f4ea6b9d24fd2164795278fa98ffb6c1, type: 3}
   - {fileID: 3856223855077511753, guid: 1a0fc3072ca96ec4283af64115b956a1, type: 3}
   - {fileID: 8204887017581438627, guid: 256da108ea4933f498908e467e4c1fc9, type: 3}
+  HarvestPrefab: {fileID: 1354996048308653523, guid: da30c56b3f093764d9d473da3bb794ef, type: 3}
+  DropAmount: 4
   CropTime: 40
-  CropReward: 1

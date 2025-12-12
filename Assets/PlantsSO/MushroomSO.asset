@@ -17,5 +17,6 @@ MonoBehaviour:
   - {fileID: 3671648868132710387, guid: 81deb2d587bf15041867526f766c512c, type: 3}
   - {fileID: 5787875867516966417, guid: 3b1e5cc58c2674149ba6c3d507969922, type: 3}
   - {fileID: 1177130784684977186, guid: db349d6ba73da3244b8f16c2c0e30065, type: 3}
+  HarvestPrefab: {fileID: 522450192520747998, guid: 1392fd565ad036744b2d2216f6eb0121, type: 3}
+  DropAmount: 4
   CropTime: 40
-  CropReward: 1

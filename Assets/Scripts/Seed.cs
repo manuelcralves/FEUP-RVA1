@@ -6,6 +6,9 @@ public class Seed : MonoBehaviour
     [Header("Plant Data")]
     public PlantSo plantData;
 
+    [Header("Plant UI")]
+    public GameObject progressUiPrefab;
+
     [Tooltip("Height offset so the plant doesn't spawn underground.")]
     public float plantYOffset = 0.01f;
 
@@ -52,6 +55,7 @@ public class Seed : MonoBehaviour
         newPlant.transform.SetParent(soil.transform);
 
         PlantObject logic = newPlant.AddComponent<PlantObject>();
+        logic.progressUiPrefab = this.progressUiPrefab;
         logic.Initialize(plantData, soil);
 
         soil.RegisterPlant(newPlant);
